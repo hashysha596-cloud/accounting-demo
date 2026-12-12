@@ -1,0 +1,16 @@
+#auth-screen, #first-setup-screen, #logout-btn { display: none !important; }
+.demo-badge {
+  display: inline-block;
+  margin-inline-start: 10px;
+  padding: 2px 10px;
+  border: 1px solid #b5562a;
+  border-radius: 999px;
+  color: #b5562a;
+  font-size: 12px;
+  font-weight: 600;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+@media print {
+  .demo-badge { display: none !important; }
+}
