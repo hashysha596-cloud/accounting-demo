@@ -3608,6 +3608,12 @@
     $("app").classList.remove("on");
     $("loginScreen").style.display = "";
   });
+  /* Public demo: enter directly, no login screen */
+  $("loginScreen").style.display = "none";
+  $("app").classList.add("on");
+  if ($("logoutBtn")) $("logoutBtn").style.display = "none";
+  renderAll(); applyRole();
+  requestAnimationFrame(segPlaceAll);
 
   /* ================= Journal form ================= */
   /* Client search bar: type the first letters of the name or the code (e.g. M-13) and pick from the results list.
